@@ -1,0 +1,16 @@
+name: Integration question
+description: Help integrating TwelveBot into your stack
+labels: ["question", "integration"]
+body:
+  - type: dropdown
+    attributes:
+      label: Language / framework
+      options: [Python, TypeScript/Node, Go, Rust, Ruby, Other]
+  - type: textarea
+    attributes:
+      label: What are you trying to build?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What have you tried?

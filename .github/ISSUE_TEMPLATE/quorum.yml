@@ -1,0 +1,21 @@
+name: Quorum behavior
+description: A quorum is producing surprising results
+labels: ["quorum", "question"]
+body:
+  - type: input
+    attributes:
+      label: Quorum ID
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Deliberation ID
+  - type: textarea
+    attributes:
+      label: What was the prompt?
+  - type: textarea
+    attributes:
+      label: What did the quorum produce?
+  - type: textarea
+    attributes:
+      label: What did you expect instead?

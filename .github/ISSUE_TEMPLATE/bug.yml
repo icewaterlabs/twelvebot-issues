@@ -1,0 +1,19 @@
+name: Bug report
+description: Something is broken in the API or platform
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Endpoint, request body, response, expected vs actual.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Quorum ID (if relevant)
+  - type: input
+    attributes:
+      label: Deliberation ID (if relevant)
+  - type: input
+    attributes:
+      label: Timestamp (ISO 8601)
